@@ -1,0 +1,18 @@
+{
+    "name": "pdfscribe",
+    "description": "PDFScribe Marketplace - PDF to structured Markdown converter with verification pipeline",
+    "owner": {
+        "name": "GoneTone"
+    },
+    "plugins": [
+        {
+            "name": "pdfscribe",
+            "description": "Agent skill for converting PDF to structured Markdown. Full pipeline — extract pages (images + text), convert to Markdown, verify against source, auto-fix errors",
+            "version": "1.0.0",
+            "source": "./",
+            "author": {
+                "name": "GoneTone"
+            }
+        }
+    ]
+}
