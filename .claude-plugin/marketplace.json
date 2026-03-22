@@ -11,7 +11,7 @@
     {
       "name": "pdfscribe",
       "description": "Agent skill for converting PDF to structured Markdown for development use. Full pipeline — extract (standalone Go binary), convert as System Analyst, verify against source, auto-fix in loop. Cross-platform, no runtime dependencies.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "source": "./",
       "author": {
         "name": "GoneTone"
