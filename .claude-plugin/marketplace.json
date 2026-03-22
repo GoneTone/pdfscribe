@@ -1,8 +1,11 @@
 {
   "name": "pdfscribe",
-  "description": "PDFScribe Marketplace - PDF to structured Markdown for development use, with SA role, standalone Go binary, and strict verification pipeline",
   "owner": {
     "name": "GoneTone"
+  },
+  "metadata": {
+    "description": "PDFScribe Marketplace - PDF to structured Markdown for development use, with SA role, standalone Go binary, and strict verification pipeline",
+    "version": "1.0.0"
   },
   "plugins": [
     {
