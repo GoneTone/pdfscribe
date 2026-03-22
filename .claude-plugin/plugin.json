@@ -1,21 +1,22 @@
 {
-    "name": "pdfscribe",
-    "description": "Agent skill for converting PDF to structured Markdown. Full pipeline — extract pages (images + text), convert to Markdown, verify against source, auto-fix errors",
-    "version": "1.0.0",
-    "author": {
-        "name": "GoneTone"
-    },
-    "homepage": "https://github.com/GoneTone/pdfscribe",
-    "repository": "https://github.com/GoneTone/pdfscribe",
-    "license": "MIT",
-    "keywords": [
-        "pdf",
-        "markdown",
-        "converter",
-        "documentation",
-        "extraction",
-        "agent",
-        "agent-skill",
-        "skill"
-    ]
+  "name": "pdfscribe",
+  "description": "Agent skill for converting PDF to structured Markdown for development use. Full pipeline — extract (standalone Go binary), convert as System Analyst, verify against source, auto-fix in loop. Cross-platform, no runtime dependencies.",
+  "version": "1.0.0",
+  "author": {
+    "name": "GoneTone"
+  },
+  "homepage": "https://github.com/GoneTone/pdfscribe",
+  "repository": "https://github.com/GoneTone/pdfscribe",
+  "license": "MIT",
+  "keywords": [
+    "pdf",
+    "markdown",
+    "converter",
+    "pdf2markdown",
+    "documentation",
+    "extraction",
+    "agent",
+    "agent-skill",
+    "skill"
+  ]
 }
